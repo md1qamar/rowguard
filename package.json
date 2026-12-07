@@ -1,0 +1,49 @@
+{
+  "name": "rowguard",
+  "version": "0.1.0",
+  "description": "Zero-LLM silent data-loss & pipeline conservation gate: AST catch-and-skip auditor, XML/CSV/JSON/NDJSON row-conservation & field-nullification profiler, and deterministic schema-drift chaos runner.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "rowguard": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "test": "npm run build && tsc -p tsconfig.test.json && node --test dist-test/test/*.test.js"
+  },
+  "keywords": [
+    "data-pipeline",
+    "etl",
+    "silent-data-loss",
+    "conservation-invariant",
+    "schema-drift",
+    "dead-letter-queue",
+    "static-analysis",
+    "ast",
+    "ai-agents",
+    "agent-skills",
+    "sarif",
+    "cli",
+    "typescript"
+  ],
+  "author": "md1qamar",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "typescript": "^5.8.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2"
+  }
+}
